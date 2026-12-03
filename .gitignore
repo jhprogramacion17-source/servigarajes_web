@@ -19,3 +19,7 @@ playwright-report/
 test-results/
 coverage/
 *.log
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
